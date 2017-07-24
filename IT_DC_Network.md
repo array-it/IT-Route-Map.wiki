@@ -1,8 +1,9 @@
 # 网络架构
 
-1.   ## STP
-2.   ## VPC
-3.   ## FabricPath
-4.   ## VXLAN
-5.   ## OTV
-6.   ## LISP
+1.   ## NXOS
+2.   ## STP
+3.   ## vPC
+4.   ## FabricPath
+5.   ## VXLAN
+6.   ## OTV
+7.   ## LISP
